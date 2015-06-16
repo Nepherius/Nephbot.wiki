@@ -34,12 +34,19 @@
 ###Raid Control
  
 list - show a list of all items being rolled
+
 add '#' - join roll for item 
+
 rem - removes from all rolls
+
 rem 'player name' - removes player from all rolls (Admin Only)
+
 flatroll - Pick random winner
+
 bid 'point amount' - Bid for item
+
 points - Show your points
+
 points 'player name' - Show points of player (Admin Only)
  
 #######raid [sub-command]
