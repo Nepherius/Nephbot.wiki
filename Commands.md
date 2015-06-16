@@ -63,7 +63,7 @@ points 'player name' - Show points of player (Admin Only)
 * reward 'point amount' - all player in raid are notified with their total points after reward is applied
 * deduct 'point amount' - all player in raid are notified with their total points after deduct is applied
 * bid 'item/item name' - Starts auction for item
-* cancebid
+* cancelbid
 * loot 'item/item name' - Adds item to flatroll list, 'clear' to clear loot list
 
 
