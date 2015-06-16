@@ -48,6 +48,14 @@ bid 'point amount' - Bid for item
 points - Show your points
 
 points 'player name' - Show points of player (Admin Only)
+
+12m - List all 12 items
+
+s7 - Loot table not added
+
+s13 - Loot table not added
+
+s42 - Loot table not added
  
 #######raid [sub-command]
 * start [description]
